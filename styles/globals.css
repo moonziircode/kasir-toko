@@ -1,0 +1,410 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  
+  /* Neumorphic Color Palette */
+  --background: #f0f2f5;
+  --foreground: #1a202c;
+  --card: #f0f2f5;
+  --card-foreground: #1a202c;
+  --popover: #ffffff;
+  --popover-foreground: #1a202c;
+  --primary: #2d3748;
+  --primary-foreground: #ffffff;
+  --secondary: #e2e8f0;
+  --secondary-foreground: #1a202c;
+  --muted: #f7fafc;
+  --muted-foreground: #718096;
+  --accent: #edf2f7;
+  --accent-foreground: #1a202c;
+  --destructive: #e53e3e;
+  --destructive-foreground: #ffffff;
+  --success: #38a169;
+  --success-foreground: #ffffff;
+  --warning: #ed8936;
+  --warning-foreground: #ffffff;
+  
+  /* Neumorphic Borders and Effects */
+  --border: rgba(45, 55, 72, 0.1);
+  --input: transparent;
+  --input-background: #f0f2f5;
+  --switch-background: #cbd5e0;
+  --ring: rgba(45, 55, 72, 0.15);
+  
+  /* Enhanced Typography Weights */
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  
+  /* Sophisticated Border Radius System */
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+  --radius-3xl: 32px;
+  
+  /* Neumorphic Shadow System */
+  --shadow-neumorphic-inset: inset 3px 3px 6px rgba(163, 177, 198, 0.4), inset -3px -3px 6px rgba(255, 255, 255, 0.8);
+  --shadow-neumorphic-small: 3px 3px 6px rgba(163, 177, 198, 0.4), -3px -3px 6px rgba(255, 255, 255, 0.8);
+  --shadow-neumorphic-medium: 6px 6px 12px rgba(163, 177, 198, 0.4), -6px -6px 12px rgba(255, 255, 255, 0.8);
+  --shadow-neumorphic-large: 12px 12px 24px rgba(163, 177, 198, 0.4), -12px -12px 24px rgba(255, 255, 255, 0.8);
+  --shadow-neumorphic-pressed: inset 6px 6px 12px rgba(163, 177, 198, 0.4), inset -6px -6px 12px rgba(255, 255, 255, 0.8);
+  
+  /* Traditional Shadows for Overlays */
+  --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  
+  /* Sidebar Variables */
+  --sidebar: #e2e8f0;
+  --sidebar-foreground: #1a202c;
+  --sidebar-primary: #2d3748;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f7fafc;
+  --sidebar-accent-foreground: #1a202c;
+  --sidebar-border: rgba(45, 55, 72, 0.1);
+  --sidebar-ring: rgba(45, 55, 72, 0.15);
+  
+  /* Chart Colors */
+  --chart-1: #4a5568;
+  --chart-2: #718096;
+  --chart-3: #a0aec0;
+  --chart-4: #cbd5e0;
+  --chart-5: #e2e8f0;
+}
+
+.dark {
+  --background: #1a202c;
+  --foreground: #f7fafc;
+  --card: #2d3748;
+  --card-foreground: #f7fafc;
+  --popover: #2d3748;
+  --popover-foreground: #f7fafc;
+  --primary: #e2e8f0;
+  --primary-foreground: #1a202c;
+  --secondary: #4a5568;
+  --secondary-foreground: #f7fafc;
+  --muted: #4a5568;
+  --muted-foreground: #a0aec0;
+  --accent: #4a5568;
+  --accent-foreground: #f7fafc;
+  --destructive: #fc8181;
+  --destructive-foreground: #1a202c;
+  --border: rgba(247, 250, 252, 0.1);
+  --input: rgba(247, 250, 252, 0.05);
+  --ring: rgba(247, 250, 252, 0.15);
+  
+  /* Dark Mode Neumorphic Shadows */
+  --shadow-neumorphic-small: 3px 3px 6px rgba(0, 0, 0, 0.3), -3px -3px 6px rgba(74, 85, 104, 0.3);
+  --shadow-neumorphic-medium: 6px 6px 12px rgba(0, 0, 0, 0.3), -6px -6px 12px rgba(74, 85, 104, 0.3);
+  --shadow-neumorphic-large: 12px 12px 24px rgba(0, 0, 0, 0.3), -12px -12px 24px rgba(74, 85, 104, 0.3);
+  --shadow-neumorphic-inset: inset 3px 3px 6px rgba(0, 0, 0, 0.3), inset -3px -3px 6px rgba(74, 85, 104, 0.3);
+  --shadow-neumorphic-pressed: inset 6px 6px 12px rgba(0, 0, 0, 0.3), inset -6px -6px 12px rgba(74, 85, 104, 0.3);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-xs: var(--radius-xs);
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+  --radius-2xl: var(--radius-2xl);
+  --radius-3xl: var(--radius-3xl);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-family);
+    letter-spacing: -0.01em;
+    overflow-x: hidden;
+  }
+}
+
+/**
+ * Enhanced typography for neumorphic design
+ */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-size: 2rem;
+      font-weight: var(--font-weight-bold);
+      line-height: 1.2;
+      letter-spacing: -0.03em;
+      color: var(--foreground);
+    }
+
+    h2 {
+      font-size: 1.75rem;
+      font-weight: var(--font-weight-semibold);
+      line-height: 1.25;
+      letter-spacing: -0.025em;
+      color: var(--foreground);
+    }
+
+    h3 {
+      font-size: 1.375rem;
+      font-weight: var(--font-weight-semibold);
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+      color: var(--foreground);
+    }
+
+    h4 {
+      font-size: 1.125rem;
+      font-weight: var(--font-weight-medium);
+      line-height: 1.4;
+      letter-spacing: -0.015em;
+      color: var(--foreground);
+    }
+
+    h5 {
+      font-size: 1rem;
+      font-weight: var(--font-weight-medium);
+      line-height: 1.4;
+      letter-spacing: -0.01em;
+      color: var(--foreground);
+    }
+
+    p {
+      font-size: 1rem;
+      font-weight: var(--font-weight-normal);
+      line-height: 1.6;
+      letter-spacing: -0.005em;
+      color: var(--foreground);
+    }
+
+    label {
+      font-size: 0.875rem;
+      font-weight: var(--font-weight-medium);
+      line-height: 1.4;
+      letter-spacing: 0;
+      color: var(--foreground);
+    }
+
+    button {
+      font-size: 1rem;
+      font-weight: var(--font-weight-medium);
+      line-height: 1.2;
+      letter-spacing: -0.005em;
+    }
+
+    input {
+      font-size: 1rem;
+      font-weight: var(--font-weight-normal);
+      line-height: 1.4;
+      letter-spacing: -0.005em;
+    }
+
+    .text-caption {
+      font-size: 0.75rem;
+      font-weight: var(--font-weight-normal);
+      line-height: 1.4;
+      letter-spacing: 0.01em;
+      color: var(--muted-foreground);
+    }
+
+    .text-micro {
+      font-size: 0.625rem;
+      font-weight: var(--font-weight-medium);
+      line-height: 1.3;
+      letter-spacing: 0.02em;
+      color: var(--muted-foreground);
+      text-transform: uppercase;
+    }
+  }
+}
+
+/* Neumorphic utility classes */
+@layer utilities {
+  /* Neumorphic Shadows */
+  .shadow-neumorphic {
+    box-shadow: var(--shadow-neumorphic-small);
+  }
+  
+  .shadow-neumorphic-md {
+    box-shadow: var(--shadow-neumorphic-medium);
+  }
+  
+  .shadow-neumorphic-lg {
+    box-shadow: var(--shadow-neumorphic-large);
+  }
+  
+  .shadow-neumorphic-inset {
+    box-shadow: var(--shadow-neumorphic-inset);
+  }
+  
+  .shadow-neumorphic-pressed {
+    box-shadow: var(--shadow-neumorphic-pressed);
+  }
+  
+  /* Traditional Shadows for Overlays */
+  .shadow-minimal {
+    box-shadow: var(--shadow-xs);
+  }
+  
+  .shadow-card {
+    box-shadow: var(--shadow-sm);
+  }
+  
+  .shadow-elevated {
+    box-shadow: var(--shadow-md);
+  }
+  
+  .shadow-floating {
+    box-shadow: var(--shadow-lg);
+  }
+  
+  .shadow-overlay {
+    box-shadow: var(--shadow-xl);
+  }
+  
+  /* Neumorphic Borders */
+  .border-neumorphic {
+    border: 1px solid var(--border);
+  }
+  
+  /* Enhanced Radius System */
+  .rounded-neumorphic {
+    border-radius: var(--radius-lg);
+  }
+  
+  .rounded-neumorphic-sm {
+    border-radius: var(--radius-md);
+  }
+  
+  .rounded-neumorphic-lg {
+    border-radius: var(--radius-xl);
+  }
+  
+  .rounded-neumorphic-xl {
+    border-radius: var(--radius-2xl);
+  }
+  
+  /* Sophisticated Transitions */
+  .transition-neumorphic {
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  .transition-smooth {
+    transition: all 0.15s ease-in-out;
+  }
+  
+  .transition-bounce {
+    transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+  
+  /* Interactive States */
+  .hover-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-neumorphic-lg);
+  }
+  
+  .active-press:active {
+    transform: scale(0.98);
+    box-shadow: var(--shadow-neumorphic-pressed);
+  }
+  
+  /* Glass Effects */
+  .glass-neumorphic {
+    background: rgba(240, 242, 245, 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(45, 55, 72, 0.1);
+  }
+  
+  /* Content Spacing */
+  .content-spacing {
+    padding: 1.5rem;
+  }
+  
+  .content-spacing-sm {
+    padding: 1rem;
+  }
+  
+  .content-spacing-lg {
+    padding: 2rem;
+  }
+}
+
+/* Scrollbar Styling */
+@layer utilities {
+  .scrollbar-neumorphic {
+    scrollbar-width: thin;
+    scrollbar-color: var(--muted-foreground) transparent;
+  }
+  
+  .scrollbar-neumorphic::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  .scrollbar-neumorphic::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  
+  .scrollbar-neumorphic::-webkit-scrollbar-thumb {
+    background-color: var(--muted-foreground);
+    border-radius: 20px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+  
+  .scrollbar-neumorphic::-webkit-scrollbar-thumb:hover {
+    background-color: var(--foreground);
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}
